@@ -1,10 +1,12 @@
 # Day 2: Networks: IP, ports, services
 
-What I built: ...
+What I built: Created a Python-based port scanner using the socket and threading modules to scan 9 common ports on my local machine (127.0.0.1). Started a test web server on port 8000
 
-What it printed: ...
+What it printed: - Port 8000 – OPEN (http-alt)
+- Port 8080 – OPEN (http-proxy)
+- Checked 9 common ports successfully.
 
-What I learned: ...
+What I learned: Learned how port scanning works, how to identify open ports using Python sockets, and how to understand network services running on a machine. Also learned the basics of Nmap for port scanning.
 
 ![output](output_day2.png)
 
