@@ -1,10 +1,20 @@
 # Day 3: How the web talks: HTTP
 
-What I built: ...
+What I built: I built a Python script (headers.py) to check HTTP security headers in a local practice web application using Flask's test client.
 
-What it printed: ...
+What it printed: Status: 200 OK
+  Content-Type: text/html; charset=utf-8
+  Content-Length: 136
+  Vary: Cookie
 
-What I learned: ...
+Missing security headers: 5
+  - Content-Security-Policy
+  - X-Frame-Options
+  - X-Content-Type-Options
+  - Strict-Transport-Security
+  - Referrer-Policy
+
+What I learned: I learned how HTTP security headers protect web applications against common attacks like clickjacking, MIME-type sniffing, and cross-site scripting (XSS). I also learned how to identify missing security protections using Python
 
 ![output](output_day3.png)
 
