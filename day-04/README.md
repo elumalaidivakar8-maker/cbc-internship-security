@@ -1,10 +1,14 @@
 # Day 4: Passwords and hashing
 
-What I built: ...
+What I built: Created a Python password hashing and verification program using PBKDF2-HMAC-SHA256 with a random salt for secure password storage
 
-What it printed: ...
+What it printed: Stored value length: 97 characters
+Same password, different stored value: True
+Right password: True
+Wrong password: False
+Plain sha256 of 'password' (never store like this): 5e884898da280471...
 
-What I learned: ...
+What I learned: Learned how password hashing, random salts, PBKDF2, and secure password comparison work. Also understood why passwords should never be stored in plain text or using fast hashing algorithms.
 
 ![output](output_day4.png)
 
