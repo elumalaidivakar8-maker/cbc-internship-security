@@ -1,10 +1,14 @@
 # Day 5: File integrity checker
 
-What I built: ...
+What I built: I built a File Integrity Monitoring (FIM) tool using Python. It uses SHA-256 hashing to create fingerprints of files and detect whether files are modified, deleted, or newly added
 
-What it printed: ...
+What it printed: Baseline saved for 3 files
+NEW      backdoor.sh
+CHANGED  config.txt
+DELETED  old.txt
 
-What I learned: ...
+
+What I learned: I learned how to use SHA-256 hashing to verify file integrity, create a baseline, and detect unauthorized file modifications, additions, and deletions. This helps identify suspicious changes and improve system security.
 
 ![output](output_day5.png)
 
