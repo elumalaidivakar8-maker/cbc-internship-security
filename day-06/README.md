@@ -1,10 +1,14 @@
 # Day 6: OWASP Top 10 and your lab
 
-What I built: ...
+What I built: Created a Python script (owasp_map.py) to map web application pages to OWASP Top 10 vulnerabilities using Flask's test client.
 
-What it printed: ...
+What it printed: 200  /login          -> A03 Injection (SQL) and A07 Identification and authentication failures
+200  /search?q=pen   -> A03 Injection (XSS: input shown as HTML)
+200  /comments       -> A03 Injection (stored XSS)
+200  /admin          -> A01 Broken access control
+200  /               -> A05 Security misconfiguration (headers, debug)
 
-What I learned: ...
+What I learned:  Learned about OWASP Top 10 (2021), common web application vulnerabilities, how to test Flask routes, and how to identify security risks in web applications.
 
 ![output](output_day6.png)
 
