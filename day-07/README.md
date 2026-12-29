@@ -1,10 +1,16 @@
 # Day 7: SQL injection and the fix
 
-What I built: ...
+What I built: Created a Python script (day-07/sqli.py) to demonstrate SQL Injection (SQLi) using SQLite. Implemented two login functions: one vulnerable to SQL injection and another secured using parameterized queries.
 
-What it printed: ...
+What it printed: Normal login, bad code : ('asha',)
+Attack, bad code       : ('admin',)  <- logged in as admin without the password!
+Attack, fixed code     : None
+Normal login, fixed    : ('asha',)
 
-What I learned: ...
+What I learned: - SQL Injection happens when user input is directly added to SQL queries.
+- Attackers can manipulate SQL queries to bypass login authentication.
+- Parameterized queries (?) prevent SQL injection by treating user input as data rather than SQL code.
+- Always use parameterized queries to protect applications from SQL injection.
 
 ![output](output_day7.png)
 
