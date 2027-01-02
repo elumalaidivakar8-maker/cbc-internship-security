@@ -1,10 +1,20 @@
 # Day 11: Plan and threat model
 
-What I built: ...
+What I built: Created a Python threat modelling script that identifies all entry points (routes) in the Flask practice application, checks their HTTP methods, assigns potential security risks, and generates a threat model report named project/THREATS.md.
 
-What it printed: ...
+What it printed: | / | GET | missing headers, debug mode |
+| /admin | GET | anyone can open it (no login check) |
+| /comments | GET,POST | stored XSS in comments |
+| /login | GET,POST | SQL injection, guessing passwords |
+| /search | GET | XSS in the search text |
 
-What I learned: ...
+Entry points: 5 | saved project/THREATS.md
+
+What I learned: - How to identify application entry points using Flask's URL map.
+- How to identify security threats such as SQL injection, XSS, and unauthorized access.
+- How to map security risks to application routes.
+- How to generate a Markdown threat model report automatically.
+- How threat modelling helps identify security weaknesses before attackers exploit them
 
 ![output](output_day11.png)
 
